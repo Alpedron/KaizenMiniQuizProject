@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaizen Quiz</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body>
+  <!--Start Screen-->
+  <div class="start-button-container">
+      <img src="image/KaizenLogo.png" alt="Kaizen Logo" class="kaizen-logo">
+      <h2>Kaizen Quiz</h2>
+      <p>Test how well you know the principles of Kaizen in your health and fitness journey!</p>
+      <button class="start-button">Start Quiz</button>
+  </div>
+
+  <!--Quiz Screen-->
+  <div class="quiz-container">
+    <h1>Kaizen : Health and Fitness Principles Quiz</h1>
+
+    <!--Score & Progress Counter-->
+    <div class="quiz-header"> 
+      <div class="progress"></div>
+      <div class="score"></div>
+    </div>
+
+    <div class="timer">Time left: </div>
+    <h2 class="question"></h2>
+    <div class="choices"></div>
+    <button class="next-button">Next</button>
+  </div>
+
+  <!--Results Screen-->
+  <div class="quiz-result"></div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
